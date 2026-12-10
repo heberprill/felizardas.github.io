@@ -1,0 +1,1 @@
+Coloque aqui: destaque.jpg (vertical 4:5), loja.jpg (horizontal 4:3) e as fotos dos modelos (ex.: modelo-1.jpg), com até 1200 px de largura.

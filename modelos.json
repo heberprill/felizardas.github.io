@@ -1,0 +1,8 @@
+[
+  { "nome": "[Nome do modelo]", "categoria": "Noiva", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-1.jpg" },
+  { "nome": "[Nome do modelo]", "categoria": "Noiva", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-2.jpg" },
+  { "nome": "[Nome do modelo]", "categoria": "Noiva", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-3.jpg" },
+  { "nome": "[Nome do modelo]", "categoria": "Debutante", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-4.jpg" },
+  { "nome": "[Nome do modelo]", "categoria": "Debutante", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-5.jpg" },
+  { "nome": "[Nome do modelo]", "categoria": "Debutante", "descricao": "[Tecido, cor e detalhes do vestido]", "foto": "fotos/modelo-6.jpg" }
+]
